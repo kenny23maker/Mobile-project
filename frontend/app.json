@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Etapa",
+    "slug": "etapa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "etapa",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16253D",
+        "foregroundImage": "./assets/images/android-foreground.png",
+        "monochromeImage": "./assets/images/android-mono.png"
+      }
+    },
+    "web": { "output": "single", "favicon": "./assets/images/favicon.png" },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        { "backgroundColor": "#16253D", "image": "./assets/images/mark.png", "imageWidth": 120 }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": { "reactCompiler": true }
+  }
+}
